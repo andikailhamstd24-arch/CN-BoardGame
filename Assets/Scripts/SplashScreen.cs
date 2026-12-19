@@ -10,6 +10,6 @@ public class SplashScreen : MonoBehaviour
     {
         yield return new WaitForSeconds(splashDuration);
 
-        SceneManager.LoadScene("MainMenuScene");
+        SceneManager.LoadScene("MainMenu");
     }
 }

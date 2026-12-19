@@ -5,20 +5,23 @@ public class MainMenuController : MonoBehaviour
 {
     [Header("Panels")]
     [SerializeField] private GameObject settingPanel;
+    [SerializeField] private CranialNavigation navigation;
 
     public void PlayGame()
     {
-        SceneManager.LoadScene("GameModeScene");
+        if (navigation == null) navigation = FindFirstObjectByType<CranialNavigation>();
+        if (navigation != null) navigation.ShowGuidebook();
+        else Debug.LogError("Run Cranial Lens > Tahap 1 > Use Existing MainMenu to connect navigation.");
     }
 
     public void OpenSetting()
     {
-        settingPanel.SetActive(true);
+        if (settingPanel != null) settingPanel.SetActive(true);
     }
 
     public void CloseSetting()
     {
-        settingPanel.SetActive(false);
+        if (settingPanel != null) settingPanel.SetActive(false);
     }
 
     public void ExitGame()

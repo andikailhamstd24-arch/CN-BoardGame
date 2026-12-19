@@ -1,0 +1,16 @@
+{
+  "entries": [
+    { "nerveNumber": 2, "title": "Optic Nerve (Saraf Optikus)", "viewLabel": "Tampak samping kiri", "function": "Berfungsi untuk menerima dan mengirimkan informasi visual dari mata ke otak sehingga kita dapat melihat.", "source": "Figma MATERI 105:199 / referensi pengguna", "imageIndex": 0, "contentAvailable": true },
+    { "nerveNumber": 3, "title": "Oculomotor Nerve (Saraf Okulomotorius)", "viewLabel": "Tampak samping kanan", "function": "Mengontrol sebagian besar gerakan bola mata, mengangkat kelopak mata, serta mengatur ukuran pupil.", "source": "Figma MATERI 105:199 / referensi pengguna", "imageIndex": 1, "contentAvailable": true },
+    { "nerveNumber": 10, "title": "Vagus Nerve (Saraf Vagus)", "viewLabel": "Tampak atas", "function": "Mengatur berbagai fungsi organ tubuh, seperti detak jantung, pencernaan, pernapasan, dan membantu proses menelan.", "source": "Figma MATERI 105:199 / referensi pengguna", "imageIndex": 2, "contentAvailable": true },
+    { "nerveNumber": 7, "title": "Facial Nerve (Saraf Fasialis)", "viewLabel": "Tampak bawah", "function": "Mengontrol ekspresi wajah seperti tersenyum, mengerutkan dahi, dan menutup mata. Juga berperan dalam pengecapan bagian depan lidah.", "source": "Figma MATERI 105:199 / referensi pengguna", "imageIndex": 3, "contentAvailable": true },
+    { "nerveNumber": 1, "title": "Saraf Olfaktorius", "imageIndex": -1, "contentAvailable": false },
+    { "nerveNumber": 4, "title": "Saraf Troklearis", "imageIndex": -1, "contentAvailable": false },
+    { "nerveNumber": 5, "title": "Saraf Trigeminus", "imageIndex": -1, "contentAvailable": false },
+    { "nerveNumber": 6, "title": "Saraf Abdusens", "imageIndex": -1, "contentAvailable": false },
+    { "nerveNumber": 8, "title": "Saraf Vestibulokoklearis", "imageIndex": -1, "contentAvailable": false },
+    { "nerveNumber": 9, "title": "Saraf Glosofaringeus", "imageIndex": -1, "contentAvailable": false },
+    { "nerveNumber": 11, "title": "Saraf Aksesorius", "imageIndex": -1, "contentAvailable": false },
+    { "nerveNumber": 12, "title": "Saraf Hipoglosus", "imageIndex": -1, "contentAvailable": false }
+  ]
+}
